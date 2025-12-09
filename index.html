@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background-color: white;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px gray;
+            overflow: hidden;
+            text-align: left;
+        }
+        .container img {
+            width: 100%;
+            border-radius: 12px 12px 0 0;
+            display: block;
+        }
+        h2 {
+            font-size: 18px;
+            margin: 12px 16px 8px 16px;
+        }
+        .info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 16px 16px 16px;
+            font-size: 14px;
+        }
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .profile img {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+        }
+        .likes-comment {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="gambar.jpg">
+        <h2>Urban Dreams</h2>
+    <div class="info">
+        <div class="profile">
+            <img src="profile.jpg">
+            <p>Cody Fisher</p>
+        </div>
+        <div class="likes-comment">
+                 <span style="display: flex; align-items: center; gap: 5px;">
+                <i class="hgi hgi-stroke hgi-favourite"></i>
+                    <span>24</span>
+                </span>
+                <span style="display: flex; align-items: center; gap: 5px;">
+                <i class="hgi hgi-stroke hgi-comment-01"></i>
+                    <span>5</span>
+                </span>
+            </div>
+    </div>
+       <div>
+       </div>
+</body>
+</html>
